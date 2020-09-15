@@ -30,7 +30,7 @@ Here we will be using union find to check if a set of vertices are cyclic.
 2. If there are 2 vertices repeating then it is cyclic.
 
 Example:
-Consider a graph 0-1-2-0 (Cyclic graph). 
-Edge 1: 0 - 1 -> {0,1}
-Edge 2: 1 - 2 -> {0,1,2}
-Edge 3: 2 - 0 -> Both the vertices are in the subset, so it is cyclic. 
+Consider a graph 0-1-2-0 (Cyclic graph). <br/>
+Edge 1: 0 - 1 -> {0,1} <br/>
+Edge 2: 1 - 2 -> {0,1,2} <br/>
+Edge 3: 2 - 0 -> Both the vertices are in the subset, so it is cyclic. <br/>
