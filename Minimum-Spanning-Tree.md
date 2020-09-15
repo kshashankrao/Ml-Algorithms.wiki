@@ -9,3 +9,28 @@ Many possible number of spanning tree can exists for a given graph.
 If a graph has edge weights, then minimum spanning tree is a spanning tree with least number of sum of edge weights.
 
 It should not be cyclic and not be disconnected.
+
+# Applications:
+
+* Interconnected telephone lines, where each line is given different weights based on the city (location). Now minimum spanning tree is required while developing a network in an organization.
+
+# Kruskal's Algorithm
+
+1. Sort the weights in ascending order and iterate it.
+2. If the edge form a cyclic pattern include in the spanning tree, else discard.
+3. Repeat the process until for V - 1 iterations. 
+
+Now how to find if a edge forms a cycle or not ?
+* Union Find
+* DFS 
+* BFS
+
+Here we will be using union find to check if a set of vertices are cyclic. 
+1. Check the vertices of the all the edge in the graph.
+2. If there are 2 vertices repeating then it is cyclic.
+
+Example:
+Consider a graph 0-1-2-0 (Cyclic graph). 
+Edge 1: 0 - 1 -> {0,1}
+Edge 2: 1 - 2 -> {0,1,2}
+Edge 3: 2 - 0 -> Both the vertices are in the subset, so it is cyclic. 
