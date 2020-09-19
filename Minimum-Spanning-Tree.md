@@ -34,3 +34,10 @@ Consider a graph 0-1-2-0 (Cyclic graph). <br/>
 Edge 1: 0 - 1 -> {0,1} <br/>
 Edge 2: 1 - 2 -> {0,1,2} <br/>
 Edge 3: 2 - 0 -> Both the vertices are in the subset, so it is cyclic. <br/>
+
+# Prim's Algorithm
+
+1. Remove all the loops and parallel edges in the graph.
+2. In prim's algorithm, any vertice can be used as root node.
+3. Choose the edge with least weight from the root node.
+4. Repeat the procedure of choosing the edge with least weight by consider the incident nodes (all previous vertices).
